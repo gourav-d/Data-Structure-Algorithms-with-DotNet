@@ -41,6 +41,8 @@ namespace CodingQuiz.DS.Tree.BinaryTree
 			bt.ArrayToBalancedBinarySearchTree();
 
 			bt.TestDeletionOnBinarySearchTree();
+
+			bt.TestBinaryTreeMaximumWidth();
 		}
 	}
 }

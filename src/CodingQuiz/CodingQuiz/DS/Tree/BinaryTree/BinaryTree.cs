@@ -398,6 +398,103 @@ namespace CodingQuiz.DS.Tree.BinaryTree
 		}
 
 		#endregion
+
+		#region BinaryTreeMaximumWidth
+
+
+		public void TestBinaryTreeMaximumWidth()
+		{
+			List<int> x = new List<int> { 50, 30, 70, 20, 40, 60, 55, 90 }; //Deletion Test
+
+			Node root = ConstructBinaryTree(x);
+			var maxWidth = BinaryTreeMaximumWidthWithRecursion(root, 0, 0);
+			Console.WriteLine($"Binary Tree Maximum Width With Recursion Solution 1: {maxWidth}");
+
+			maxWidth = BinaryTreeMaximumWidthWithQueue(root);
+			Console.WriteLine($"Binary Tree Maximum Width With Queue Solution 2: {maxWidth}");
+		}
+
+		/*
+			BinaryTreeMaximumWidth Solution 1 using recursion
+		*/
+		public int BinaryTreeMaximumWidthWithRecursion(Node root, int maxWidth, int level)
+		{
+			//update only setwidth when level in more than current value
+
+			if (root == null)
+			{
+				return maxWidth;
+			}
+
+			level = level + 1;
+			if (level > maxWidth)
+			{
+				maxWidth = level;
+			}
+
+			maxWidth = BinaryTreeMaximumWidthWithRecursion(root.LeftChildrens, maxWidth, level);
+			maxWidth = BinaryTreeMaximumWidthWithRecursion(root.RightChilrens, maxWidth, level);
+			level--;
+			Console.WriteLine(maxWidth);
+			return maxWidth;
+		}
+
+		/*
+			BinaryTreeMaximumWidth Solution 1 using recursion
+		*/
+		public int BinaryTreeMaximumWidthWithQueue(Node root)
+		{
+			int maxWidth = 0;
+
+			if (root == null)
+			{
+				return maxWidth;
+			}
+
+			Queue<Node> queue = new Queue<Node>();
+
+			queue.Enqueue(root);
+			maxWidth++;
+
+
+			while (queue.Count > 0)
+			{
+				List<Node> temp = new List<Node>();
+
+				foreach (var item in queue.ToList())
+				{
+					temp.Add(item);
+				}
+
+				if (maxWidth < temp.Count)
+				{
+					maxWidth = temp.Count;
+				}
+
+				while (queue.Count > 0)
+				{
+					queue.Dequeue();
+				}
+
+				foreach (var item in temp)
+				{
+					if (item.LeftChildrens != null)
+						queue.Enqueue(item.LeftChildrens);
+
+					if (item.RightChilrens != null)
+						queue.Enqueue(item.RightChilrens);
+				}
+
+				temp.Clear();
+			}
+
+			
+			return maxWidth;
+		}
+
+
+
+		#endregion
 	}
 }
 
