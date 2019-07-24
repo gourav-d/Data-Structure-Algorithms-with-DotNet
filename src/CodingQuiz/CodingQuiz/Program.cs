@@ -8,6 +8,7 @@ namespace CodingQuiz
 	{
 		static void Main(string[] args)
 		{
+			CodingQuiz.DS.Graph.GraphQuiz.Entry();
 			//CodingQuiz.DS.Sorting.Quick.QuickSort.Entry();
 			//System.Diagnostics.Process.Start("CMD.exe", "echo hello");
 			//Quiz.Array.SentenceReversal.Entry();

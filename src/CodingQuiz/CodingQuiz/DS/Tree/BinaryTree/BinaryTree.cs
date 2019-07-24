@@ -440,7 +440,7 @@ namespace CodingQuiz.DS.Tree.BinaryTree
 		}
 
 		/*
-			BinaryTreeMaximumWidth Solution 1 using recursion
+			BinaryTreeMaximumWidth Solution 1 using Queue
 		*/
 		public int BinaryTreeMaximumWidthWithQueue(Node root)
 		{

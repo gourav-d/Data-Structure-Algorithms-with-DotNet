@@ -3,12 +3,6 @@ using System.Collections.Generic;
 
 namespace CodingQuiz.DS.Graph
 {
-	//public class Vertice
-	//{
-	//	//Vertices
-	//	public List<Edge> Edges { get; set; }
-	//}
-
 	public class Edge
 	{
 		public int Vertice { get; set; }
