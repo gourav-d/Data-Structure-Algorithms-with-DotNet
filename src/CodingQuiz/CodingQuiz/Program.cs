@@ -9,7 +9,8 @@ namespace CodingQuiz
 	{
 		static void Main(string[] args)
 		{
-			TestCasecade.CasecadeEntry();
+			DP.Decorator.TestDecorator.DecoratorEntry();
+			//TestCasecade.CasecadeEntry();
 			//CodingQuiz.DS.Graph.GraphQuiz.Entry();
 			//CodingQuiz.DS.Sorting.Quick.QuickSort.Entry();
 			//System.Diagnostics.Process.Start("CMD.exe", "echo hello");
