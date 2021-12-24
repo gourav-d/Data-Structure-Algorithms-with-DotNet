@@ -1,4 +1,5 @@
-﻿using System;
+﻿using CodingQuiz.DP.Cascade;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 
@@ -8,7 +9,8 @@ namespace CodingQuiz
 	{
 		static void Main(string[] args)
 		{
-			CodingQuiz.DS.Graph.GraphQuiz.Entry();
+			TestCasecade.CasecadeEntry();
+			//CodingQuiz.DS.Graph.GraphQuiz.Entry();
 			//CodingQuiz.DS.Sorting.Quick.QuickSort.Entry();
 			//System.Diagnostics.Process.Start("CMD.exe", "echo hello");
 			//Quiz.Array.SentenceReversal.Entry();
@@ -20,7 +22,7 @@ namespace CodingQuiz
 			//CodingQuiz.DS.Tree.BinaryTree.TestBinaryTree.Entry();
 			//CodingQuiz.DS.Sorting.Binary.BinarySearchWithLoop.Entry();
 			//DesignPatternsCommand.Demo.Entry();
-			CodingQuiz.DS.Tree.BinaryTree.TestBinaryTree.Entry();
+			//CodingQuiz.DS.Tree.BinaryTree.TestBinaryTree.Entry();
 
 			//Console.WriteLine("Hello World!");
 			Console.ReadKey();
