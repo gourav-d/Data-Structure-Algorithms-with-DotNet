@@ -7,9 +7,10 @@ namespace CodingQuiz
 {
 	class Program
 	{
-		static void Main(string[] args)
+		static void Main()
 		{
-			DP.Decorator.TestDecorator.DecoratorEntry();
+			DP.Factory.TestFactory.FactoryEntry();
+			//DP.Decorator.TestDecorator.DecoratorEntry();
 			//TestCasecade.CasecadeEntry();
 			//CodingQuiz.DS.Graph.GraphQuiz.Entry();
 			//CodingQuiz.DS.Sorting.Quick.QuickSort.Entry();

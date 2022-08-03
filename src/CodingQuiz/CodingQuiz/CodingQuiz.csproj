@@ -2,11 +2,13 @@
 
   <PropertyGroup>
     <OutputType>Exe</OutputType>
-    <TargetFramework>netcoreapp3.1</TargetFramework>
+    <TargetFramework>net6.0</TargetFramework>
   </PropertyGroup>
 
   <ItemGroup>
-    <Folder Include="DP\Command\" />
+    <Compile Remove="DP\Command\**" />
+    <EmbeddedResource Remove="DP\Command\**" />
+    <None Remove="DP\Command\**" />
   </ItemGroup>
 
 </Project>

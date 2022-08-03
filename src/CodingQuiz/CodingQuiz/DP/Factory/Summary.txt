@@ -1,0 +1,21 @@
+﻿It is a Creational Design Pattern
+
+A Factory Pattern or Factory Method Pattern says that just define an
+interface or abstract class for creating an object but let the
+subclasses decide which class to instantiate. In other words, subclasses
+are responsible to create the instance of the class.
+
+The Factory Method Pattern is also known as Virtual Constructor
+
+- We can achive single responsibility principle(method/class).
+	- One Class or method take responsibility for creating the instances.
+- It promotes the loose-coupling 
+
+
+Usage of Factory Design Pattern
+we create object without exposing the creation logic to client and the client use the same common interface to create new type of object.
+ When a class doesn't know what sub-classes will be required to create
+ When a class wants that its sub-classes specify the objects to be
+created.
+2
+ When the parent classes choose the creation of objects to its subclasses.
