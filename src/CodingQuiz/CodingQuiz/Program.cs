@@ -1,4 +1,5 @@
 ﻿using CodingQuiz.DP.Cascade;
+using CodingQuiz.SP.SOLID.LSP;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -9,7 +10,8 @@ namespace CodingQuiz
 	{
 		static void Main()
 		{
-			DP.Factory.TestFactory.FactoryEntry();
+			TestLSP.LSPEntry();
+			//DP.Factory.TestFactory.FactoryEntry();
 			//DP.Decorator.TestDecorator.DecoratorEntry();
 			//TestCasecade.CasecadeEntry();
 			//CodingQuiz.DS.Graph.GraphQuiz.Entry();
