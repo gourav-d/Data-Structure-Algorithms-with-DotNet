@@ -1,14 +1,14 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.Text;
 
 namespace CodingQuiz.Quiz.Array
 {
+	[EntryClass("UniqueCharactersInAString")]
 	public class UniqueCharactersInAString
 	{
+		[EntryMethod]
 		public static void Entry()
 		{
-
 			UniqueCharactersInAString obj = new UniqueCharactersInAString();
 			obj.UniqueCharactersInAStringCheck("abcdea");
 			obj.UniqueCharactersInAStringCheck("abcde");

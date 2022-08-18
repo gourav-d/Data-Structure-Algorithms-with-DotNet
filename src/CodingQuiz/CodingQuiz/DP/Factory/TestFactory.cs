@@ -3,8 +3,10 @@ using System;
 
 namespace CodingQuiz.DP.Factory
 {
+	[EntryClass("Factory")]
 	internal class TestFactory
 	{
+		[EntryMethod]
 		public static void FactoryEntry()
 		{
 			Console.WriteLine("Enter a number of wheels between 1 and 12 to build a vehicle and press enter");

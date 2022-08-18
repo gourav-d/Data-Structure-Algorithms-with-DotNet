@@ -1,11 +1,12 @@
 ﻿using System;
-using System.Collections.Generic;
 using System.Text;
 
 namespace CodingQuiz.Quiz.Array
 {
+	[EntryClass("SentenceReversal")]
 	public class SentenceReversal
 	{
+		[EntryMethod]
 		public static void Entry()
 		{
 			SentenceReversal sentenceReversal = new SentenceReversal();

@@ -2,8 +2,10 @@
 
 namespace CodingQuiz.Quiz.Array
 {
+	[EntryClass("LeftRightRotation")]
 	public class LeftRightRotation
 	{
+		[EntryMethod]
 		public static void Entry()
 		{
 			Console.WriteLine("Right Rotation");

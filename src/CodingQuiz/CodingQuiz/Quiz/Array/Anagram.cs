@@ -1,16 +1,16 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.Linq;
-using System.Text;
 
 namespace CodingQuiz.Quiz.Array
 {
+	[EntryClass("Anagram")]
 	public class Anagram
 	{
 
 		/// <summary>
 		/// Another solution will be like, sort the char array and then start comparing
 		/// </summary>
+		[EntryMethod]
 		public static void Entry()
 		{
 			Anagram anagram = new Anagram();

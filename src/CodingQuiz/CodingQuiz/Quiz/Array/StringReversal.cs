@@ -1,11 +1,11 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Text;
 
 namespace CodingQuiz.Quiz.Array
 {
+	[EntryClass("StringReversal")]
 	public class StringReversal
 	{
+		[EntryMethod]
 		public static void Entry()
 		{
 			StringReversal stringReversal = new StringReversal();

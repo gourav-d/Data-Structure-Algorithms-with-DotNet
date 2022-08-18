@@ -1,11 +1,12 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.Text;
 
 namespace CodingQuiz.Quiz.Array
 {
+	[EntryClass("PairSum")]
 	public class PairSum
 	{
+		[EntryMethod]
 		public static void Entry()
 		{
 			PairSum ps = new PairSum();

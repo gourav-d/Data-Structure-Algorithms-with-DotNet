@@ -3,8 +3,10 @@ using CodingQuiz.DP.Visitor.Offers;
 
 namespace CodingQuiz.DP.Visitor
 {
+	[EntryClass("Visitor")]
 	public class TestVisitorSample
 	{
+		[EntryMethod]
 		public static void VisitorEntry()
 		{
 			//Visit Gas Station

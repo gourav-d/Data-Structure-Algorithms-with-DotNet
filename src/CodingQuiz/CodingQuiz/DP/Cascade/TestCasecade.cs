@@ -4,8 +4,10 @@ using System;
 
 namespace CodingQuiz.DP.Cascade
 {
+	[EntryClass("Cascade")]
 	class TestCasecade
 	{
+		[EntryMethod]
 		public static void CasecadeEntry()
 		{
 			//Client Code using Cascade design pattern

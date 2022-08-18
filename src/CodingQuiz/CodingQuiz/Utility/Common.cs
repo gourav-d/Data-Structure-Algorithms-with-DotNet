@@ -1,8 +1,6 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Text;
 
-namespace CodingQuiz
+namespace CodingQuiz.Utility
 {
 	public class Common
 	{

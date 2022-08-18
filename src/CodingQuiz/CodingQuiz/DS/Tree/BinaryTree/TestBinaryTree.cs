@@ -1,11 +1,12 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.Text;
 
 namespace CodingQuiz.DS.Tree.BinaryTree
 {
+	[EntryClass("BinaryTree")]
 	public class TestBinaryTree
 	{
+		[EntryMethod]
 		public static void Entry()
 		{
 			BinaryTree bt = new BinaryTree();

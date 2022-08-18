@@ -1,7 +1,9 @@
 ﻿namespace CodingQuiz.SP.SOLID.LSP
 {
+	[EntryClass("LSP")]
 	internal class TestLSP
 	{
+		[EntryMethod]
 		public static void LSPEntry()
 		{
 			System.Console.WriteLine("Liskov Substitution Principle: Fruit");

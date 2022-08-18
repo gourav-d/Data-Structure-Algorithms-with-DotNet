@@ -2,8 +2,10 @@
 
 namespace CodingQuiz.DP.Decorator
 {
+	[EntryClass("Decorator")]
 	class TestDecorator
 	{
+		[EntryMethod]
 		public static void DecoratorEntry()
 		{
 			IPizza pizza = new Pizza();

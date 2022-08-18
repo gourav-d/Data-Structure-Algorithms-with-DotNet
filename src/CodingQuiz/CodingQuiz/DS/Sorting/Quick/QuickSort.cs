@@ -1,4 +1,4 @@
-﻿using CodingQuiz;
+﻿using CodingQuiz.Utility;
 
 namespace CodingQuiz.DS.Sorting.Quick
 {

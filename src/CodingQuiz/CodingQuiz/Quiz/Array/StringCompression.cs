@@ -2,8 +2,10 @@
 
 namespace CodingQuiz.Quiz.Array
 {
+	[EntryClass("StringCompression")]
 	public class StringCompression
 	{
+		[EntryMethod]
 		public static void Entry()
 		{
 			StringCompression strCompression = new StringCompression();

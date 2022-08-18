@@ -1,14 +1,15 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
-using System.Text;
 
 namespace CodingQuiz.DS.Graph
 {
+	[EntryClass("Graph")]
 	public class GraphQuiz
 	{
 		#region CountNumberOfIslands
 
+		[EntryMethod]
 		public static void Entry()
 		{
 			GraphQuiz g1 = new GraphQuiz();

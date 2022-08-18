@@ -1,8 +1,8 @@
-﻿using CodingQuiz.DP.Cascade;
-using CodingQuiz.SP.SOLID.LSP;
+﻿global using CodingQuiz.Utility;
 using System;
 using System.Collections.Generic;
 using System.Linq;
+
 
 namespace CodingQuiz
 {
@@ -10,7 +10,25 @@ namespace CodingQuiz
 	{
 		static void Main()
 		{
-			TestLSP.LSPEntry();
+			MethodInvokerEngine methodInvoker = new MethodInvokerEngine();
+			methodInvoker.Invoke("Decorator");
+			methodInvoker.Invoke("ChainOfResponsibility");
+			methodInvoker.Invoke("Decorator");
+			methodInvoker.Invoke("Factory");
+			methodInvoker.Invoke("Visitor");
+			methodInvoker.Invoke("Graph");
+			methodInvoker.Invoke("BinaryTree");
+			methodInvoker.Invoke("Anagram");
+			methodInvoker.Invoke("LSP");
+			methodInvoker.Invoke("LeftRightRotation");
+			methodInvoker.Invoke("PairSum");
+			methodInvoker.Invoke("SentenceReversal");
+			methodInvoker.Invoke("StringCompression");
+			methodInvoker.Invoke("StringReversal");
+			methodInvoker.Invoke("UniqueCharactersInAString");
+
+			//DP.ChainOfResponsibility.Lab1.TestCoR.Entry();
+			//TestLSP.LSPEntry();
 			//DP.Factory.TestFactory.FactoryEntry();
 			//DP.Decorator.TestDecorator.DecoratorEntry();
 			//TestCasecade.CasecadeEntry();
