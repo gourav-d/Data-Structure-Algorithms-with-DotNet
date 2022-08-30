@@ -11,6 +11,7 @@ namespace CodingQuiz
 		static void Main()
 		{
 			MethodInvokerEngine methodInvoker = new MethodInvokerEngine();
+			methodInvoker.Invoke("Builder");
 			methodInvoker.Invoke("Decorator");
 			methodInvoker.Invoke("ChainOfResponsibility");
 			methodInvoker.Invoke("Decorator");
