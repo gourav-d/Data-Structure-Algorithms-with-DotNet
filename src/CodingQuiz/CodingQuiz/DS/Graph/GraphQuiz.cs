@@ -12,8 +12,11 @@ namespace CodingQuiz.DS.Graph
 		[EntryMethod]
 		public static void Entry()
 		{
-			GraphQuiz g1 = new GraphQuiz();
-			g1.CountNumberOfIslands();
+			//Lab1.GraphAdjacencyMatrix.Execute();
+			Lab2.GraphAdjacencyList.Execute();
+
+			//GraphQuiz g1 = new GraphQuiz();
+			//g1.CountNumberOfIslands();
 		}
 
 		public void CountNumberOfIslands()

@@ -11,4 +11,16 @@
     <None Remove="DP\Command\**" />
   </ItemGroup>
 
+  <ItemGroup>
+    <None Remove="DS\Graph\Graph_Index.md" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="DS\Graph\Graph_Index.md" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="DS\Graph\Doc\Img\" />
+  </ItemGroup>
+
 </Project>
