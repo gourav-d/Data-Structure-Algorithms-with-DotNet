@@ -4,12 +4,11 @@ using System.Linq;
 
 namespace CodingQuiz.DS.Graph
 {
-	[EntryClass("Graph")]
+	
 	public class GraphQuiz
 	{
 		#region CountNumberOfIslands
 
-		[EntryMethod]
 		public static void Entry()
 		{
 			//Lab1.GraphAdjacencyMatrix.Execute();
