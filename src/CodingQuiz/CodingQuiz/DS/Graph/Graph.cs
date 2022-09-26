@@ -9,9 +9,8 @@
 			//Lab1.GraphAdjacencyMatrix.Execute();
 			//Lab2.GraphAdjacencyList.Execute();
 			//Lab3.GraphTraversalUsingList.Execute();
-			Lab4.GraphTraversalUsingMatrix.Execute();
-			//GraphQuiz g1 = new GraphQuiz();
-			//g1.CountNumberOfIslands();
+			//Lab4.GraphTraversalUsingMatrix.Execute();
+			Lab5.FindNumberOfIslands.Execute();
 		}
 	}
 }
