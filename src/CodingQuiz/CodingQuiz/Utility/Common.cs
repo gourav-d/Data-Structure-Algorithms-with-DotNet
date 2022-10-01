@@ -2,7 +2,7 @@
 
 namespace CodingQuiz.Utility
 {
-	public class Common
+	public static class Common
 	{
 		public static void WriteToConsole(string message)
 		{
