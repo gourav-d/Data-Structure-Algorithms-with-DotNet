@@ -13,6 +13,7 @@
 
   <ItemGroup>
     <Folder Include="DS\Graph\Doc\Img\" />
+    <Folder Include="DS\Hashing\" />
   </ItemGroup>
 
 </Project>
