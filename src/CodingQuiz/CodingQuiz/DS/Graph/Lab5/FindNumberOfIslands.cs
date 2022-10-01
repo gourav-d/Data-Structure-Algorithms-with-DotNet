@@ -4,45 +4,100 @@ using System.Linq;
 
 namespace CodingQuiz.DS.Graph.Lab5
 {
-	internal class FindNumberOfIslands
+	/*
+	https://www.geeksforgeeks.org/find-number-of-islands/
+
+	int[,] data = new int[,] {
+		{ 1, 1, 0, 0, 0 },
+		{ 0, 1, 0, 0, 1 },
+		{ 1, 0, 0, 1, 1 },
+		{ 0, 0, 0, 0, 0 },
+		{ 1, 0, 1, 0, 1 },
+	}; //Output = 5
+
+	int[,] data = new int[,] {
+		{ 0, 0, 0 },
+		{ 1, 1, 0 },
+		{ 1, 1, 0 },
+		{ 0, 0, 1 },
+		{ 0, 0, 1 },
+		{ 1, 1, 0 }
+	}; //Output = 1
+
+	int[,] data = new int[,] {
+		{ 1, 0, 0, 0, 0, 0 },
+		{ 1, 0, 1, 1, 1, 1 },
+		{ 0, 0, 0, 0, 0, 0 },
+		{ 1, 1, 1, 0, 1, 1 },
+		{ 1, 1, 1, 0, 1, 1 },
+		{ 0, 0, 0, 0, 1, 1 }
+	}; //Output = 4
+
+	*/
+
+	internal class FindNumberOfIslandsUsingSameArrary
 	{
 		#region CountNumberOfIslands
 
 		public static void Execute()
 		{
-			FindNumberOfIslands findNumberOfIslands = new FindNumberOfIslands();
-			findNumberOfIslands.CountNumberOfIslands();
-		}
-
-		public void CountNumberOfIslands()
-		{
-			//https://www.geeksforgeeks.org/find-number-of-islands/
-
-			int[,] data = new int[,] {
+			Console.WriteLine("\nFind number of Islands using same array");
+			int[,] data = new int[,]
+			{
 				{ 1, 1, 0, 0, 0 },
 				{ 0, 1, 0, 0, 1 },
 				{ 1, 0, 0, 1, 1 },
 				{ 0, 0, 0, 0, 0 },
 				{ 1, 0, 1, 0, 1 },
-			}; //Output = 6
+			}; //Output = 5
 
-			//int[,] data = new int[,] {
-			//	{ 0, 0, 0 },
-			//	{ 1, 1, 0 },
-			//	{ 1, 1, 0 },
-			//	{ 0, 0, 1 },
-			//	{ 0, 0, 1 },
-			//	{ 1, 1, 0 }
-			//}; //Output = 1
+			CountNumberOfIslands(data);
 
-			//int[,] data = new int[,] {
-			//	{ 1, 0, 0, 0, 0, 0 },
-			//	{ 1, 0, 1, 1, 1, 1 },
-			//	{ 0, 0, 0, 0, 0, 0 },
-			//	{ 1, 1, 1, 0, 1, 1 },
-			//	{ 1, 1, 1, 0, 1, 1 },
-			//	{ 0, 0, 0, 0, 1, 1 }
-			//}; //Output = 4
+			Console.WriteLine("\n==============================");
+
+			data = new int[,]
+			{
+				{ 0, 0, 0 },
+				{ 1, 1, 0 },
+				{ 1, 1, 0 },
+				{ 0, 0, 1 },
+				{ 0, 0, 1 },
+				{ 1, 1, 0 }
+			}; //Output = 1
+			CountNumberOfIslands(data);
+			Console.WriteLine("\n==============================");
+
+			data = new int[,]
+			{
+				{ 1, 0, 0, 0, 0, 0 },
+				{ 1, 0, 1, 1, 1, 1 },
+				{ 0, 0, 0, 0, 0, 0 },
+				{ 1, 1, 1, 0, 1, 1 },
+				{ 1, 1, 1, 0, 1, 1 },
+				{ 0, 0, 0, 0, 1, 1 }
+			};//Output = 4
+			CountNumberOfIslands(data);
+			Console.WriteLine("\n==============================");
+		}
+
+		private static void Print(int[,] arr)
+		{
+			int row = arr.GetLength(0);
+			int col = arr.GetLength(1);
+
+			for (int i = 0; i < row; i++)
+			{
+				for (int j = 0; j < col; j++)
+				{
+					Console.Write($"{arr[i, j]}  ");
+				}
+				Console.WriteLine();
+			}
+		}
+
+		public static void CountNumberOfIslands(int[,] data)
+		{
+			Print(data);
 
 			int rowMax = data.GetLength(0);
 			int colMax = data.GetLength(1);
@@ -56,7 +111,7 @@ namespace CodingQuiz.DS.Graph.Lab5
 				{
 					if (!visited.Any(e => e.Item1 == i && e.Item2 == j) && data[i, j] == 1)
 					{
-						visited = Traverse(i, j, data, visited);
+						Traverse(i, j, data, visited);
 						islandCount++;
 					}
 				}
@@ -75,31 +130,29 @@ namespace CodingQuiz.DS.Graph.Lab5
 				50	51	52	53	54
 		*/
 
-		private List<Tuple<int, int>> Traverse(int i, int j, int[,] data, List<Tuple<int, int>> visited)
+		private static void Traverse(int i, int j, int[,] data, List<Tuple<int, int>> visited)
 		{
 			int rowMax = data.GetLength(0);
 			int colMax = data.GetLength(1);
 
 			if (i >= rowMax || j >= colMax || i < 0 || j < 0)
 			{
-				return visited;
+				return;
 			}
 
 			if (data[i, j] == 1 && !visited.Any(e => e.Item1 == i && e.Item2 == j))
 			{
 				visited.Add(Tuple.Create(i, j));
-				visited = Traverse(i, j + 1, data, visited);//right
-				visited = Traverse(i, j - 1, data, visited);//left
-				visited = Traverse(i + 1, j, data, visited);//down, 
-															//we will not consider UP traversal because we are already coming from top to bottom with the help of loop.
-															//So, we already covered that scenario
-				visited = Traverse(i - 1, j + 1, data, visited);//diagonally upper right
-				visited = Traverse(i + 1, j + 1, data, visited);//diagonally lower right
-				visited = Traverse(i - 1, j - 1, data, visited);//diagonally upper left
-				visited = Traverse(i + 1, j - 1, data, visited);//diagonally lower left 
+				Traverse(i, j + 1, data, visited);//right
+				Traverse(i, j - 1, data, visited);//left
+				Traverse(i + 1, j, data, visited);//down,
+				Traverse(i - 1, j + 1, data, visited);//diagonally upper right
+				Traverse(i + 1, j + 1, data, visited);//diagonally lower right
+				Traverse(i - 1, j - 1, data, visited);//diagonally upper left
+				Traverse(i + 1, j - 1, data, visited);//diagonally lower left 
 			}
 
-			return visited;
+			return;
 		}
 		#endregion
 	}
