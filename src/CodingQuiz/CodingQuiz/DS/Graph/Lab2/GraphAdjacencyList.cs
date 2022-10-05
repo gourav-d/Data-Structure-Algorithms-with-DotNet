@@ -48,10 +48,7 @@ namespace CodingQuiz.DS.Graph.Lab2.UnDirectedGraph
 
 	public class AdjacencyListUnDirectedGraph
 	{
-		int v = 5;
-
 		List<AdjacencyGraph> _adjacencyGraph = new List<AdjacencyGraph>();
-
 
 		public void Inti()
 		{

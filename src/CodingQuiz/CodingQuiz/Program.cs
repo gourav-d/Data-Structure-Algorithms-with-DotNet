@@ -28,6 +28,7 @@ namespace CodingQuiz
 			methodInvoker.Invoke("StringReversal");
 			methodInvoker.Invoke("UniqueCharactersInAString");
 			methodInvoker.Invoke("Searching");
+			methodInvoker.Invoke("Hashing");
 
 			//DP.ChainOfResponsibility.Lab1.TestCoR.Entry();
 			//TestLSP.LSPEntry();
