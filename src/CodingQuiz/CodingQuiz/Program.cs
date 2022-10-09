@@ -12,9 +12,9 @@ namespace CodingQuiz
 	{
 		static void Main()
 		{
-			MInCoinChangeProblem mInCoinChangeProblem = new MInCoinChangeProblem();
-			mInCoinChangeProblem.Execute();
-			//MethodInvokerEngine methodInvoker = new MethodInvokerEngine();
+			//MInCoinChangeProblem mInCoinChangeProblem = new MInCoinChangeProblem();
+			//mInCoinChangeProblem.Execute();
+			MethodInvokerEngine methodInvoker = new MethodInvokerEngine();
 			//methodInvoker.Invoke("Builder");
 			//methodInvoker.Invoke("Decorator");
 			//methodInvoker.Invoke("ChainOfResponsibility");
@@ -32,7 +32,7 @@ namespace CodingQuiz
 			//methodInvoker.Invoke("StringReversal");
 			//methodInvoker.Invoke("UniqueCharactersInAString");
 			//methodInvoker.Invoke("Searching");
-			//methodInvoker.Invoke("Hashing");
+			methodInvoker.Invoke("Hashing");
 
 			//DP.ChainOfResponsibility.Lab1.TestCoR.Entry();
 			//TestLSP.LSPEntry();

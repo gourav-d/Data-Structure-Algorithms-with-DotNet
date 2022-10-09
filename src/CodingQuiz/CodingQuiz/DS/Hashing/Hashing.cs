@@ -6,7 +6,8 @@
 		[EntryMethod]
 		public static void Entry()
 		{
-			Lab1.LinearProbing.Execute();
+			//Lab1.LinearProbing.Execute();
+			Lab2.OpenHashing.Execute();
 		}
 	}
 }
