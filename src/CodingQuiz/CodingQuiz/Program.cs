@@ -1,4 +1,6 @@
 ﻿global using CodingQuiz.Utility;
+using CodingQuiz.Quiz.DynamicProgramming;
+using CodingQuiz.Quiz.DynamicProgramming.MinCoinChangeProblem;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -10,25 +12,27 @@ namespace CodingQuiz
 	{
 		static void Main()
 		{
-			MethodInvokerEngine methodInvoker = new MethodInvokerEngine();
-			methodInvoker.Invoke("Builder");
-			methodInvoker.Invoke("Decorator");
-			methodInvoker.Invoke("ChainOfResponsibility");
-			methodInvoker.Invoke("Decorator");
-			methodInvoker.Invoke("Factory");
-			methodInvoker.Invoke("Visitor");
-			methodInvoker.Invoke("Graph");
-			methodInvoker.Invoke("BinaryTree");
-			methodInvoker.Invoke("Anagram");
-			methodInvoker.Invoke("LSP");
-			methodInvoker.Invoke("LeftRightRotation");
-			methodInvoker.Invoke("PairSum");
-			methodInvoker.Invoke("SentenceReversal");
-			methodInvoker.Invoke("StringCompression");
-			methodInvoker.Invoke("StringReversal");
-			methodInvoker.Invoke("UniqueCharactersInAString");
-			methodInvoker.Invoke("Searching");
-			methodInvoker.Invoke("Hashing");
+			MInCoinChangeProblem mInCoinChangeProblem = new MInCoinChangeProblem();
+			mInCoinChangeProblem.Execute();
+			//MethodInvokerEngine methodInvoker = new MethodInvokerEngine();
+			//methodInvoker.Invoke("Builder");
+			//methodInvoker.Invoke("Decorator");
+			//methodInvoker.Invoke("ChainOfResponsibility");
+			//methodInvoker.Invoke("Decorator");
+			//methodInvoker.Invoke("Factory");
+			//methodInvoker.Invoke("Visitor");
+			//methodInvoker.Invoke("Graph");
+			//methodInvoker.Invoke("BinaryTree");
+			//methodInvoker.Invoke("Anagram");
+			//methodInvoker.Invoke("LSP");
+			//methodInvoker.Invoke("LeftRightRotation");
+			//methodInvoker.Invoke("PairSum");
+			//methodInvoker.Invoke("SentenceReversal");
+			//methodInvoker.Invoke("StringCompression");
+			//methodInvoker.Invoke("StringReversal");
+			//methodInvoker.Invoke("UniqueCharactersInAString");
+			//methodInvoker.Invoke("Searching");
+			//methodInvoker.Invoke("Hashing");
 
 			//DP.ChainOfResponsibility.Lab1.TestCoR.Entry();
 			//TestLSP.LSPEntry();
